@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Experiment measuring ERPs in VR",
+  "description": "This dataset contains EEG recordings from 48 participants collected to study event-related potentials (ERPs) during several visual tasks presented in virtual reality (VR). Tasks include luminance and regularity conditions in frontoparallel and perpendicular orientations, plus signal presentation on a screen versus in VR. Data were recorded at 512 Hz and organized according to the BIDS specification.",
+  "methods_description": "EEG was recorded at a 512 Hz sampling rate from 48 participants performing six visual tasks (Lumfront, Lumperp, Regfront, Regperp, Signalscreen, Signalvr) in virtual reality.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -9,6 +11,20 @@
     "Alexis Makin": {},
     "Michael Batterley": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
+      "term": "visual perception"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds005841.v1.0.0",
@@ -26,37 +42,18 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "7.35 GB (289 files)"
   ],
   "formats": [
     ".bdf",
     ".json",
     ".md",
     ".tsv"
-  ],
-  "description": "This dataset contains EEG recordings from 48 participants collected to study event-related potentials (ERPs) during several visual tasks presented in virtual reality (VR) and on a screen. Tasks include luminance and regularity conditions in frontal and perpendicular orientations, as well as signal presentation on a screen and in VR. Data were recorded at 512 Hz and organized according to the BIDS specification.",
-  "methods_description": "EEG was recorded at a 512 Hz sampling rate while participants completed six visual tasks (Lumfront, Lumperp, Regfront, Regperp, Signalscreen, Signalvr) in virtual reality and on screen.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "virtual reality"
-    },
-    {
-      "term": "visual perception"
-    },
-    {
-      "term": "symmetry"
-    }
   ],
   "source_hash": "1ebf7a1f3f3b99914baf4b0355486ab1e7eeb7911c0e746a6172155b1b2aba24"
 }
