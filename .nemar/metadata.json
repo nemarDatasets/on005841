@@ -1,0 +1,30 @@
+{
+  "version": "2.0",
+  "dataset_id": "on005841",
+  "source": "openneuro",
+  "source_id": "ds005841",
+  "title": "EEG Experiment measuring ERPs in VR",
+  "authors": {
+    "Elena Karakashevska": {},
+    "Alexis Makin": {},
+    "Michael Batterley": {}
+  },
+  "license": "CC0",
+  "dataset_type": "raw",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds005841.v1.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.6.0",
+  "recording_modality": [
+    "eeg"
+  ],
+  "datatypes": [
+    "eeg"
+  ],
+  "acknowledgements": "Thanks to all participants and collaborators."
+}
