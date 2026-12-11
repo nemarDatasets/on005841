@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Experiment measuring ERPs in VR",
-  "description": "This dataset contains EEG recordings from 48 participants collected to study event-related potentials (ERPs) during several visual tasks presented in virtual reality (VR). Tasks include luminance and regularity conditions in frontoparallel and perpendicular orientations, plus signal presentation on a screen versus in VR. Data were recorded at 512 Hz and organized according to the BIDS specification.",
-  "methods_description": "EEG was recorded at a 512 Hz sampling rate from 48 participants performing six visual tasks (Lumfront, Lumperp, Regfront, Regperp, Signalscreen, Signalvr) in virtual reality.",
+  "description": "This dataset contains EEG recordings from 48 participants in a study of event-related potentials (ERPs) elicited during several visual tasks presented in virtual reality (VR). Tasks included luminance and regularity conditions in frontal and perpendicular orientations, as well as signal presentation on a screen and in VR. EEG was recorded at a 512 Hz sampling rate and organized according to BIDS.",
+  "methods_description": "EEG was recorded at 512 Hz from 48 participants performing six visual tasks (Lumfront, Lumperp, Regfront, Regperp, Signalscreen, Signalvr) in virtual reality and on-screen conditions.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -53,7 +53,8 @@
     ".bdf",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "1ebf7a1f3f3b99914baf4b0355486ab1e7eeb7911c0e746a6172155b1b2aba24"
+  "source_hash": "bdca59ec6ba5d1515d0fbaade78d3da2c17b07e2440b66a672719e0c43bcd619"
 }
