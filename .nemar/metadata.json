@@ -1,30 +1,62 @@
 {
   "version": "2.0",
-  "dataset_id": "on005841",
-  "source": "openneuro",
-  "source_id": "ds005841",
+  "pipeline_stage": "validated",
   "title": "EEG Experiment measuring ERPs in VR",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Elena Karakashevska": {},
     "Alexis Makin": {},
     "Michael Batterley": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds005841.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on005841",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on005841",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.6.0",
-  "recording_modality": [
+  "modalities": [
     "eeg"
   ],
-  "datatypes": [
-    "eeg"
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
   ],
-  "acknowledgements": "Thanks to all participants and collaborators."
+  "formats": [
+    ".bdf",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "This dataset contains EEG recordings from 48 participants collected to study event-related potentials (ERPs) during several visual tasks presented in virtual reality (VR) and on a screen. Tasks include luminance and regularity conditions in frontal and perpendicular orientations, as well as signal presentation on a screen and in VR. Data were recorded at 512 Hz and organized according to the BIDS specification.",
+  "methods_description": "EEG was recorded at a 512 Hz sampling rate while participants completed six visual tasks (Lumfront, Lumperp, Regfront, Regperp, Signalscreen, Signalvr) in virtual reality and on screen.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
+      "term": "visual perception"
+    },
+    {
+      "term": "symmetry"
+    }
+  ],
+  "source_hash": "1ebf7a1f3f3b99914baf4b0355486ab1e7eeb7911c0e746a6172155b1b2aba24"
 }
