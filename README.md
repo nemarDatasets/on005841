@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on005841-blue)](https://doi.org/10.82901/nemar.on005841)
+
 # EEG Experiment Measuring ERPs in VR
 
 This dataset contains EEG recordings from a study investigating event-related potentials (ERPs) during different visual tasks in virtual reality.
